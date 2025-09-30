@@ -127,16 +127,18 @@ h1 {
 
   .input-row {
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
+    align-items: stretch;
   }
 
-  #taskInput {
-    flex: 1 1 100%; /* Input takes full width */
+  #taskInput { /* Input takes full width */
+    width: 100%;
+    flex: none;
   }
 
   #addBtn {
-    flex: 1 1 100%; /* Button takes full width */
-    margin-top: 10px;
+    width: 100%;
+    flex: none;
   }
 }
 
@@ -147,16 +149,17 @@ h1 {
 
   #taskInput,
   #addBtn {
-    padding: 10px;
+    padding: 12px;
     font-size: 14px;
   }
 
   #taskList li {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   #taskList li .delete-btn {
     font-size: 11px;
+    padding: 5px 10px;
   }
 
   .container {
