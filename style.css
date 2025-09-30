@@ -22,7 +22,7 @@ body {
   padding: 25px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
   height: auto;
-  margin: 0 auto; /* Centers container on the page */
+  margin: 0 auto;
 }
 
 h1 {
@@ -35,18 +35,20 @@ h1 {
 
 .input-row {
   display: flex;
-  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
-  gap: 10px; 
+  flex-wrap: wrap; 
+  gap: 10px;
+  width: 100%;
 }
 
 #taskInput {
-  flex: 1 1 100%; /* Allow the input to take full width by default */
+  flex: 1 1 70%; 
   padding: 12px 14px;
   border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 14px;
   outline: none;
   transition: border 0.2s;
+  box-sizing: border-box;
 }
 
 #taskInput:focus {
@@ -54,7 +56,7 @@ h1 {
 }
 
 #addBtn {
-  flex: 1 1 100%; /* Allow button to take full width on small screens */
+  flex: 1 1 25%;
   padding: 12px 16px;
   border: none;
   background: #222;
@@ -63,6 +65,7 @@ h1 {
   border-radius: 8px;
   cursor: pointer;
   transition: background 0.2s;
+  box-sizing: border-box;
 }
 
 #addBtn:hover {
@@ -91,7 +94,6 @@ h1 {
   background: #f0f0f0;
 }
 
-/* Delete Button */
 #taskList li .delete-btn {
   background: #f5f5f5;
   border: 1px solid #ddd;
@@ -109,7 +111,6 @@ h1 {
   color: #222;
 }
 
-/* Responsive Design */
 @media screen and (max-width: 768px) {
   .container {
     width: 100%;
@@ -121,15 +122,16 @@ h1 {
   }
 
   .input-row {
-    flex-direction: column;
+    flex-direction: column; 
+    align-items: stretch; 
   }
 
   #taskInput {
-    flex: 1 1 100%; /* Full width on smaller screens */
+    flex: 1 1 100%; 
   }
 
   #addBtn {
-    flex: 1 1 100%; /* Full width on smaller screens */
+    flex: 1 1 100%; 
     margin-top: 10px;
   }
 }
@@ -141,14 +143,14 @@ h1 {
 
   #taskInput,
   #addBtn {
-    font-size: 16px; /* Increase font size for easier readability */
+    font-size: 16px; 
   }
 
   #taskList li {
-    font-size: 12px; /* Slightly smaller font for task items */
+    font-size: 12px; 
   }
 
   #taskList li .delete-btn {
-    font-size: 11px; /* Adjust delete button size */
+    font-size: 11px; 
   }
 }
